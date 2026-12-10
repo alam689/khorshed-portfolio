@@ -1,0 +1,181 @@
+// All portfolio content lives here — edit this file to update the site.
+
+export const profile = {
+  name: 'Md. Khorshed Alam',
+  shortName: 'Khorshed Alam',
+  title: 'Technology & Business Transformation Leader',
+  currentRole: 'Head of IT, Premier Cement Mills Limited',
+  location: 'Dhaka, Bangladesh',
+  phone: '01911-612696',
+  phoneHref: 'tel:+8801911612696',
+  email: 'alam689@gmail.com',
+  seeking: 'CIO · CTO · CBPO',
+  cvFile: 'Khorshed_Alam_CV.docx', // served from public/; replace with a PDF if preferred
+  photo: 'khorshed-alam.jpg', // served from public/
+  linkedin: 'https://www.linkedin.com/in/md-khorshed-alam-90b74624/',
+  tagline:
+    'I redesign how businesses work, then build the technology that runs them, from IT strategy and governance to ERP, data and secure infrastructure.',
+  summary: [
+    'Technology and business transformation leader with 17+ years of progressive experience across enterprise software engineering, ERP, IT operations and business process re-engineering, including 9 years leading the IT function of a major cement manufacturer and its sister concerns.',
+    'As Head of IT at Premier Cement Mills Limited, I own IT strategy, governance, enterprise applications, infrastructure and information security, and lead ERP and digital initiatives across cement, LPG, agro-food and edible-oil businesses.',
+    'I redesign end-to-end processes such as order-to-cash and procure-to-pay before automating them, combining a hands-on architecture background (Oracle, SQL Server, PostgreSQL, Python, Node.js, React) with governance, stakeholder management and change leadership.',
+  ],
+};
+
+export const stats = [
+  { value: 17, suffix: '+', label: 'Years in enterprise technology' },
+  { value: 9, suffix: '', label: 'Years as Head of IT' },
+  { value: 4, suffix: '', label: 'Business units supported' },
+  { value: 7, suffix: '+', label: 'Major ERP client engagements' },
+];
+
+export const competencies = [
+  { icon: 'compass', title: 'IT Strategy & Governance', text: 'Technology roadmaps, IT policy and governance frameworks approved at Board level.' },
+  { icon: 'layers', title: 'Enterprise Architecture', text: 'Infrastructure, networks and IT operations built for dependable, secure service.' },
+  { icon: 'grid', title: 'ERP Strategy & Delivery', text: 'End-to-end ERP implementation, customization and continuous optimization.' },
+  { icon: 'flow', title: 'Business Process Re-engineering', text: 'Redesigning order-to-cash and procure-to-pay before automating them.' },
+  { icon: 'spark', title: 'Digital Transformation', text: 'Change leadership that moves people and processes, not only systems.' },
+  { icon: 'shield', title: 'Information Security & Risk', text: 'Security policy, NGFW, WAF and SIEM roadmaps, plus business continuity.' },
+  { icon: 'chart', title: 'Data & Business Intelligence', text: 'Reporting and decision support that leadership can act on.' },
+  { icon: 'code', title: 'Full-Stack Delivery', text: 'Hands-on with Python, Node.js and React, from API design to UI.' },
+  { icon: 'wallet', title: 'IT Budgeting & Vendors', text: 'Budget ownership, vendor selection and contract management.' },
+  { icon: 'users', title: 'Team Leadership', text: 'Mentoring teams and aligning stakeholders across business units.' },
+  { icon: 'database', title: 'Database Performance', text: 'Database architecture, tuning, recovery and audit controls.' },
+  { icon: 'factory', title: 'Manufacturing & Supply Chain', text: 'Systems for production, supply chain, sales and distribution.' },
+];
+
+export const experience = [
+  {
+    role: 'Head of IT',
+    company: 'Premier Cement Mills Limited',
+    period: 'Oct 2017 – Present',
+    location: 'Dhaka, Bangladesh',
+    summary:
+      'Lead the IT function for a cement manufacturer and its sister concerns, accountable for IT strategy, governance, business systems, infrastructure and information security.',
+    highlights: [
+      'Led preparation of the IT Policy & IT Governance Framework and Information Security Policy for Board approval, with an IT Steering Committee governing IT and information security.',
+      'Own the ERP platform end to end (development, implementation, customization and continuous improvement) across finance, procurement, inventory, production, sales and distribution.',
+      'Lead business process analysis and re-engineering, redesigning cross-functional workflows to remove manual handoffs, duplicate data entry and approval delays.',
+      'Delivered a mobile sales-force application on Python/Django REST APIs: dealer orders, challan allocation, retailer credit, collections, attendance and target-vs-achievement tracking.',
+      'Led modernization of the core ERP database platform, including migration from SQL Server 2016 to SQL Server 2025, performance tuning, recovery and audit controls.',
+      'Defined a phased security roadmap covering next-generation firewall, web application firewall and SIEM-based monitoring.',
+      'Oversee IT infrastructure, networks, end-user services and technology vendors.',
+      'Extend ERP, technology and web platform support to sister concerns Delta LPG, Delta Agro Food Industries and Rupsha Edible Oil.',
+    ],
+    tags: ['IT Strategy', 'Governance', 'ERP', 'BPR', 'Security', 'Django', 'SQL Server'],
+  },
+  {
+    role: 'General Manager (IT)',
+    company: 'Shakti Foundation for Disadvantaged Women',
+    period: 'Dec 2015 – Sep 2017',
+    location: 'Banani, Dhaka',
+    summary: 'Led IT and electronic data operations supporting organization-wide programs and back-office functions.',
+    highlights: [
+      'Planned, organized, controlled and evaluated IT systems and electronic data operations.',
+      'Shaped ICT strategy, policies and procedures and led their rollout across the organization.',
+      'Diagnosed technology and operational issues and delivered timely, practical solutions.',
+      'Supported business analysis, business development and IT systems management.',
+    ],
+    tags: ['ICT Strategy', 'IT Operations', 'Policy'],
+  },
+  {
+    role: 'Senior Software Engineer',
+    company: 'SM Group of Companies Limited',
+    period: 'Jul 2013 – Dec 2015',
+    location: 'Gulshan, Dhaka',
+    summary: 'Contributed to enterprise ERP development, implementation and business process analysis.',
+    highlights: [
+      'Developed and customized ERP modules: Accounts, Procurement, Inventory, Order Processing, Production, HR, Payroll, Fleet, Merchandising and Commercial.',
+      'Worked with business stakeholders to analyze requirements and translate them into ERP functionality.',
+      'Supported ERP implementation, customization and reporting with Crystal Reports and Jasper Reports.',
+    ],
+    tags: ['ERP Development', 'Business Analysis', 'Reporting'],
+  },
+  {
+    role: 'Software Engineer',
+    company: 'AdvancedERP (BD) Limited',
+    period: 'Dec 2009 – Jun 2013',
+    location: 'DOHS, Baridhara, Dhaka',
+    summary: 'Worked on ERP product development, web-based ERP solutions and client implementation projects.',
+    highlights: [
+      'Developed ERP modules for Accounts, Procurement, Inventory, Order Processing, Production, HR, Payroll, Fleet, Merchandising, Commercial and Loan Management.',
+      'Participated in ERP implementation, customization and client-specific requirement analysis.',
+      'Developed operational and management reports using Crystal Reports and Jasper Reports.',
+      'Delivered for Ibn Sina Pharmaceuticals, Meghna Group, Bestway Group, Narayanganj Club, Destiny Group, Concord Group and RAK Ceramics.',
+    ],
+    tags: ['ERP Product', 'Oracle', 'Implementation'],
+  },
+];
+
+export const initiatives = [
+  {
+    title: 'IT Governance Framework',
+    kicker: 'Governance',
+    text: 'IT Policy, IT Governance Framework and Information Security Policy prepared for Board approval, overseen by an IT Steering Committee.',
+  },
+  {
+    title: 'Mobile Sales-Force Platform',
+    kicker: 'Digital Sales',
+    text: 'Field app on Django REST APIs covering dealer orders, challan allocation, retailer credit, collections, attendance and targets across the sales hierarchy.',
+  },
+  {
+    title: 'ERP Database Modernization',
+    kicker: 'Platform',
+    text: 'Core ERP database migrated from SQL Server 2016 to SQL Server 2025, with performance tuning, recovery and audit controls.',
+  },
+  {
+    title: 'Phased Security Roadmap',
+    kicker: 'Cybersecurity',
+    text: 'Staged plan for next-generation firewall, web application firewall and SIEM-based monitoring.',
+  },
+  {
+    title: 'Process Re-engineering',
+    kicker: 'BPR',
+    text: 'Order-to-cash and procure-to-pay redesigned before automation, removing manual handoffs and approval delays.',
+  },
+  {
+    title: 'Group-wide ERP Support',
+    kicker: 'Multi-business',
+    text: 'ERP and platform support extended to Delta LPG, Delta Agro Food Industries and Rupsha Edible Oil.',
+  },
+];
+
+export const skills = [
+  { group: 'Enterprise Systems', items: ['ERP', 'CRM', 'PMS', 'Business Analysis', 'Process Automation', 'Custom System Development'] },
+  { group: 'ERP Modules', items: ['Finance', 'Procurement', 'Inventory', 'Production', 'Sales & Distribution', 'HR & Payroll', 'Fleet Management'] },
+  { group: 'Databases', items: ['Oracle Database', 'Microsoft SQL Server', 'PostgreSQL', 'Performance Tuning', 'Backup & Recovery'] },
+  { group: 'Backend & APIs', items: ['Python', 'Django / DRF', 'Node.js', 'Express.js', 'NestJS', 'REST API Design'] },
+  { group: 'Frontend', items: ['JavaScript', 'TypeScript', 'React'] },
+  { group: 'Platforms & Infrastructure', items: ['Linux', 'Windows Server', 'IIS', 'Oracle APEX', 'Oracle Application Server'] },
+  { group: 'Security & Governance', items: ['IT Governance Frameworks', 'Information Security Policy', 'Firewall', 'WAF (Web Application Firewall)'] },
+  { group: 'Reporting & BI', items: ['Crystal Reports', 'Jasper Reports', 'Decision Support'] },
+];
+
+export const education = [
+  { degree: 'Master of Information Technology (MIT)', school: 'University of Dhaka', year: '2015' },
+  { degree: 'PG Diploma in IT: Database Design & Development', school: 'IDB Scholarship Project', year: '2008' },
+  { degree: 'BSc in Mathematics', school: 'Shahjalal University of Science & Technology', year: '2006' },
+  { degree: 'Higher Secondary Certificate (Science)', school: 'Juranpur Adarsha College', year: '1999' },
+  { degree: 'Secondary School Certificate (Science)', school: 'Jamal Kandi Osmania High School', year: '1997' },
+];
+
+export const certifications = [
+  { name: 'Oracle Certified Associate (OCA) & Oracle Certified Professional (OCP), Oracle Database', issuer: 'Oracle Corporation', year: '2008–2009' },
+  { name: 'Oracle Database Administration', issuer: 'IBCS-Primex, Dhaka', year: '2013' },
+  { name: 'Linux System Administration & Server Configuration', issuer: 'IAC, BUET, Dhaka', year: '2012' },
+];
+
+export const languages = [
+  { name: 'Bangla', level: 'Fluent' },
+  { name: 'English', level: 'Professional working proficiency' },
+];
+
+export const navLinks = [
+  { id: 'about', label: 'About' },
+  { id: 'expertise', label: 'Expertise' },
+  { id: 'experience', label: 'Experience' },
+  { id: 'initiatives', label: 'Initiatives' },
+  { id: 'skills', label: 'Skills' },
+  { id: 'education', label: 'Education' },
+  { id: 'contact', label: 'Contact' },
+];
