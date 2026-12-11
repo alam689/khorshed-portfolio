@@ -244,6 +244,13 @@ export const certifications = [
   { name: 'Oracle Certified Associate (OCA) & Oracle Certified Professional (OCP) — Developer', issuer: 'Oracle Corporation', year: '2008–2009' },
 ];
 
+// Contact section: ways to work together. `topic` pre-fills the enquiry type in the form.
+export const engagements = [
+  { icon: 'briefcase', topic: 'Executive role', text: 'Full-time CXO-level IT leadership: strategy, governance, ERP and transformation.' },
+  { icon: 'compass', topic: 'Advisory', text: 'Independent advice on IT strategy, governance, security or ERP decisions.' },
+  { icon: 'flow', topic: 'Transformation program', text: 'Leading ERP, process re-engineering or digital transformation programs.' },
+];
+
 export const languages = [
   { name: 'Bangla', level: 'Fluent' },
   { name: 'English', level: 'Professional working proficiency' },
