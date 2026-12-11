@@ -2,7 +2,7 @@
 // each topic has keywords and builds its answer from data.js, so answers stay in step
 // with the rest of the site. No external AI service is used.
 import {
-  profile, roleValue, experience, initiatives, skills, education, certifications, languages,
+  profile, leadershipValue, experience, initiatives, skills, education, certifications, languages,
 } from './data.js';
 
 const current = experience[0];
@@ -16,10 +16,11 @@ const topics = [
     action: { label: 'Read the full profile', href: '#about' },
   },
   {
-    keywords: ['cio', 'cto', 'cbpo', 'hire', 'why', 'value', 'fit', 'bring', 'strength', 'strengths', 'suitable'],
+    keywords: ['cio', 'cto', 'cbpo', 'cxo', 'executive', 'leadership', 'leader', 'hire', 'why', 'value', 'fit', 'bring', 'strength', 'strengths', 'suitable'],
     answer: () =>
-      `${profile.shortName} is open to ${profile.seeking} roles. What ${profile.shortName} brings to each:\n` +
-      roleValue.map((r) => `• ${r.role}: ${r.items.join(', ')}`).join('\n'),
+      `${profile.shortName} brings CXO-level IT leadership, built over 17+ years from ERP engineering to running the IT function of a multi-business group:\n` +
+      list(leadershipValue),
+    action: { label: 'See key initiatives', href: '#initiatives' },
   },
   {
     keywords: ['current', 'now', 'premier', 'cement', 'head', 'today', 'present'],
@@ -99,7 +100,7 @@ const topics = [
 ];
 
 export const suggestions = [
-  'Why hire Khorshed as CIO?',
+  'Why hire Khorshed for IT leadership?',
   'What is the current role?',
   'Key initiatives',
   'Certifications',
@@ -133,7 +134,7 @@ export function answer(question) {
   });
   if (!best) {
     return {
-      text: `I don't have an answer to that one. I can tell you about experience, leadership value for CIO, CTO and CBPO roles, initiatives, skills, certifications, education or how to get in touch. For anything else, please email ${profile.email}.`,
+      text: `I don't have an answer to that one. I can tell you about experience, IT leadership value, initiatives, skills, certifications, education or how to get in touch. For anything else, please email ${profile.email}.`,
       action: { label: 'Send a message', href: '#contact' },
       fallback: true,
     };

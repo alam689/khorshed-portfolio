@@ -25,11 +25,16 @@ export const profile = {
   ],
 };
 
-// Hero card: what each target role gets, backed by work described elsewhere on the site.
-export const roleValue = [
-  { role: 'CIO', items: ['Board-approved IT governance', 'Group-wide ERP', 'Cyber risk roadmap'] },
-  { role: 'CTO', items: ['Platform modernization', 'Mobile & API delivery', 'Data & BI'] },
-  { role: 'CBPO', items: ['End-to-end process re-engineering', 'O2C & P2P redesign', 'Change leadership'] },
+// Hero card: CXO-level IT leadership value, backed by work described elsewhere on the site.
+export const leadershipValue = [
+  'Board-approved IT governance',
+  'Group-wide ERP',
+  'End-to-end process re-engineering',
+  'Cyber risk roadmap',
+  'Platform modernization',
+  'Mobile & API delivery',
+  'Data & BI',
+  'Change leadership',
 ];
 
 export const stats = [
@@ -60,7 +65,7 @@ export const careerPath = [
   { year: '2013', role: 'Senior Software Engineer', org: 'SM Group' },
   { year: '2015', role: 'General Manager (IT)', org: 'Shakti Foundation' },
   { year: '2017', role: 'Head of IT', org: 'Premier Cement Group' },
-  { year: 'Next', role: 'CIO · CTO · CBPO', org: 'Enterprise leadership', next: true },
+  { year: 'Next', role: 'CXO-level IT leadership', org: 'Enterprise leadership', next: true },
 ];
 
 export const experience = [
@@ -150,14 +155,13 @@ export const experience = [
   },
 ];
 
-// Ordered by what a CIO panel weighs first: governance, risk, group scope, then delivery.
-// `why` explains what the work enables for the business; `roles` ties it to the target roles.
+// Ordered by what an executive panel weighs first: governance, risk, group scope, then delivery.
+// `why` explains what the work enables for the business.
 export const initiatives = [
   {
     icon: 'compass',
     title: 'IT Governance Framework',
     kicker: 'Governance',
-    roles: ['CIO'],
     text: 'IT Policy, IT Governance Framework and Information Security Policy prepared for Board approval, overseen by an IT Steering Committee.',
     why: 'Gives the Board clear oversight of technology risk, investment and accountability.',
   },
@@ -165,7 +169,6 @@ export const initiatives = [
     icon: 'shield',
     title: 'Phased Security Roadmap',
     kicker: 'Cyber risk',
-    roles: ['CIO', 'CTO'],
     text: 'Staged plan for next-generation firewall, web application firewall and SIEM-based monitoring.',
     why: 'Turns cyber risk into a staged plan the business can approve, fund and track.',
   },
@@ -173,7 +176,6 @@ export const initiatives = [
     icon: 'layers',
     title: 'Group-wide ERP & Platforms',
     kicker: 'Multi-business',
-    roles: ['CIO'],
     text: 'ERP, technology and web platform support extended from Premier Cement to Delta LPG, Delta Agro Food Industries and Rupsha Edible Oil.',
     why: 'Extends one IT function’s platforms and expertise across four businesses.',
   },
@@ -181,7 +183,6 @@ export const initiatives = [
     icon: 'flow',
     title: 'Process Re-engineering',
     kicker: 'Business process',
-    roles: ['CBPO'],
     text: 'Order-to-cash and procure-to-pay redesigned before automation, removing manual handoffs, duplicate data entry and approval delays.',
     why: 'Fixes the process first, so automation speeds up the right work.',
   },
@@ -189,7 +190,6 @@ export const initiatives = [
     icon: 'spark',
     title: 'Mobile Sales-Force Platform',
     kicker: 'Digital sales',
-    roles: ['CTO', 'CBPO'],
     text: 'Field app on Django REST APIs covering dealer orders, challan allocation, retailer credit, collections, attendance and targets across the sales hierarchy.',
     why: 'Gives sales management direct visibility of orders, credit, collections and targets from the field.',
   },
@@ -197,7 +197,6 @@ export const initiatives = [
     icon: 'database',
     title: 'ERP Database Modernization',
     kicker: 'Platform',
-    roles: ['CTO'],
     text: 'Core ERP database migrated from SQL Server 2016 to SQL Server 2025, with performance tuning, recovery and audit controls.',
     why: 'Keeps the system the business runs on current, supported, recoverable and auditable.',
   },

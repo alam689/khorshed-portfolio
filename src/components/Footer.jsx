@@ -9,7 +9,6 @@ export default function Footer() {
           {profile.linkedin && (
             <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
           )}
-          <a href="#top">Back to top ↑</a>
         </div>
       </div>
     </footer>

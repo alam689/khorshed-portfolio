@@ -17,11 +17,6 @@ export default function Initiatives() {
             <span className="initiative__num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
             <div className="initiative__top">
               <span className="initiative__icon"><Icon name={it.icon} size={20} /></span>
-              <ul className="initiative__roles" aria-label="Relevant roles">
-                {it.roles.map((r) => (
-                  <li key={r}>{r}</li>
-                ))}
-              </ul>
             </div>
             <p className="initiative__kicker">{it.kicker}</p>
             <h3>{it.title}</h3>

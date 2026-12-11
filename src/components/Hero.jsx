@@ -1,4 +1,4 @@
-import { profile, roleValue, stats } from '../data.js';
+import { profile, leadershipValue, stats } from '../data.js';
 import { useCountUp } from '../hooks.js';
 import Icon from './Icon.jsx';
 
@@ -60,17 +60,12 @@ export default function Hero() {
           <div className="hero__card-name">{profile.name}</div>
           <div className="hero__card-role">{profile.currentRole}</div>
           <div className="hero__value">
-            <p className="hero__value-title">What I bring to the role</p>
-            {roleValue.map((r) => (
-              <div className="hero__value-row" key={r.role}>
-                <span className="hero__value-role">{r.role}</span>
-                <div className="hero__pillars">
-                  {r.items.map((p) => (
-                    <span key={p}>{p}</span>
-                  ))}
-                </div>
-              </div>
-            ))}
+            <p className="hero__value-title">CXO-level IT leadership</p>
+            <div className="hero__pillars">
+              {leadershipValue.map((p) => (
+                <span key={p}>{p}</span>
+              ))}
+            </div>
           </div>
         </aside>
       </div>
