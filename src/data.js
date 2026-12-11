@@ -25,6 +25,23 @@ export const profile = {
   ],
 };
 
+// About section: leadership principles, each backed by work described in Experience and Initiatives.
+export const principles = [
+  { icon: 'flow', title: 'Process before technology', text: 'Redesign how the work flows, as with order-to-cash and procure-to-pay, then automate the better process.' },
+  { icon: 'compass', title: 'Governance the Board can see', text: 'IT policy, governance and security frameworks taken to the Board and overseen by an IT Steering Committee.' },
+  { icon: 'layers', title: 'One IT function, many businesses', text: 'Shared platforms and expertise across cement, LPG, agro-food and edible-oil businesses.' },
+  { icon: 'code', title: 'Hands-on depth behind decisions', text: 'An engineering and architecture background that keeps strategy grounded in what technology can deliver.' },
+];
+
+// About section: quick facts card.
+export const atAGlance = [
+  { label: 'Current role', value: 'Head of IT, Premier Cement Mills Limited' },
+  { label: 'Sectors led', value: 'Cement · LPG · Agro-food · Edible oil' },
+  { label: 'Earlier sectors', value: 'Microfinance · Diversified group · ERP software' },
+  { label: 'Qualification', value: 'Master of IT, University of Dhaka' },
+  { label: 'Based in', value: 'Dhaka, Bangladesh' },
+];
+
 // Hero card: CXO-level IT leadership value, backed by work described elsewhere on the site.
 export const leadershipValue = [
   'Board-approved IT governance',
