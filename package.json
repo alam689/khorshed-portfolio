@@ -8,7 +8,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist --dotfiles -m \"Deploy site\""
+    "deploy": "gh-pages -d dist --dotfiles -m \"Deploy site\"",
+    "test": "node tests/run.mjs",
+    "test:live": "node tests/run.mjs --live"
   },
   "dependencies": {
     "react": "^18.3.1",
@@ -17,6 +19,7 @@
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.4",
     "gh-pages": "^6.3.0",
+    "puppeteer-core": "^24.43.1",
     "vite": "^5.4.11"
   }
 }
