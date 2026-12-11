@@ -61,19 +61,26 @@ export const stats = [
   { value: 7, suffix: '+', label: 'Major ERP client engagements' },
 ];
 
+// Expertise section: leadership tiers, from boardroom to engine room. Each competency names its tier.
+export const expertiseTiers = [
+  { key: 'board', label: 'Boardroom', title: 'Strategy, risk & people', text: 'Setting direction, governing risk and investment, and leading teams.' },
+  { key: 'business', label: 'Business', title: 'Transformation & operations', text: 'Processes and systems that change how the business runs.' },
+  { key: 'engine', label: 'Engine room', title: 'Technology & delivery', text: 'The technical depth that makes it work.' },
+];
+
 export const competencies = [
-  { icon: 'compass', title: 'IT Strategy & Governance', text: 'Technology roadmaps, IT policy and governance frameworks approved at Board level.' },
-  { icon: 'layers', title: 'Enterprise Architecture', text: 'Infrastructure, networks and IT operations built for dependable, secure service.' },
-  { icon: 'grid', title: 'ERP Strategy & Delivery', text: 'End-to-end ERP implementation, customization and continuous optimization.' },
-  { icon: 'flow', title: 'Business Process Re-engineering', text: 'Redesigning order-to-cash and procure-to-pay before automating them.' },
-  { icon: 'spark', title: 'Digital Transformation', text: 'Change leadership that moves people and processes, not only systems.' },
-  { icon: 'shield', title: 'Information Security & Risk', text: 'Security policy, NGFW, WAF and SIEM roadmaps, plus business continuity.' },
-  { icon: 'chart', title: 'Data & Business Intelligence', text: 'Reporting and decision support that leadership can act on.' },
-  { icon: 'code', title: 'Full-Stack Delivery', text: 'Hands-on with Python, Node.js and React, from API design to UI.' },
-  { icon: 'wallet', title: 'IT Budgeting & Vendors', text: 'Budget ownership, vendor selection and contract management.' },
-  { icon: 'users', title: 'Team Leadership', text: 'Mentoring teams and aligning stakeholders across business units.' },
-  { icon: 'database', title: 'Database Performance', text: 'Database architecture, tuning, recovery and audit controls.' },
-  { icon: 'factory', title: 'Manufacturing & Supply Chain', text: 'Systems for production, supply chain, sales and distribution.' },
+  { icon: 'compass', tier: 'board', title: 'IT Strategy & Governance', text: 'Technology roadmaps, IT policy and governance frameworks approved at Board level.' },
+  { icon: 'layers', tier: 'engine', title: 'Enterprise Architecture', text: 'Infrastructure, networks and IT operations built for dependable, secure service.' },
+  { icon: 'grid', tier: 'business', title: 'ERP Strategy & Delivery', text: 'End-to-end ERP implementation, customization and continuous optimization.' },
+  { icon: 'flow', tier: 'business', title: 'Business Process Re-engineering', text: 'Redesigning order-to-cash and procure-to-pay before automating them.' },
+  { icon: 'spark', tier: 'business', title: 'Digital Transformation', text: 'Change leadership that moves people and processes, not only systems.' },
+  { icon: 'shield', tier: 'board', title: 'Information Security & Risk', text: 'Security policy, NGFW, WAF and SIEM roadmaps, plus business continuity.' },
+  { icon: 'chart', tier: 'engine', title: 'Data & Business Intelligence', text: 'Reporting and decision support that leadership can act on.' },
+  { icon: 'code', tier: 'engine', title: 'Full-Stack Delivery', text: 'Hands-on with Python, Node.js and React, from API design to UI.' },
+  { icon: 'wallet', tier: 'board', title: 'IT Budgeting & Vendors', text: 'Budget ownership, vendor selection and contract management.' },
+  { icon: 'users', tier: 'board', title: 'Team Leadership', text: 'Mentoring teams and aligning stakeholders across business units.' },
+  { icon: 'database', tier: 'engine', title: 'Database Performance', text: 'Database architecture, tuning, recovery and audit controls.' },
+  { icon: 'factory', tier: 'business', title: 'Manufacturing & Supply Chain', text: 'Systems for production, supply chain, sales and distribution.' },
 ];
 
 // Career progression strip above the timeline; the last step is the role being sought.
