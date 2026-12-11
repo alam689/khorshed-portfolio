@@ -10,7 +10,7 @@ export const profile = {
   phoneHref: 'tel:+8801911612696',
   email: 'alam689@gmail.com',
   seeking: 'CIO · CTO · CBPO',
-  cvFile: 'Khorshed_Alam_CV.docx', // served from public/; replace with a PDF if preferred
+  cvFile: 'Md_Khorshed_Alam_CV.docx', // served from public/; replace with a PDF if preferred
   photo: 'khorshed-alam.jpg', // served from public/
   linkedin: 'https://www.linkedin.com/in/md-khorshed-alam-90b74624/',
   // Web3Forms access key (from web3forms.com). Contact form messages are emailed to you.
@@ -24,6 +24,13 @@ export const profile = {
     'I redesign end-to-end processes such as order-to-cash and procure-to-pay before automating them, combining a hands-on architecture background (Oracle, SQL Server, PostgreSQL, Python, Node.js, React) with governance, stakeholder management and change leadership.',
   ],
 };
+
+// Hero card: what each target role gets, backed by work described elsewhere on the site.
+export const roleValue = [
+  { role: 'CIO', items: ['Board-approved IT governance', 'Group-wide ERP', 'Cyber risk roadmap'] },
+  { role: 'CTO', items: ['Platform modernization', 'Mobile & API delivery', 'Data & BI'] },
+  { role: 'CBPO', items: ['Order-to-cash redesign', 'Procure-to-pay', 'Process automation'] },
+];
 
 export const stats = [
   { value: 17, suffix: '+', label: 'Years in enterprise technology' },

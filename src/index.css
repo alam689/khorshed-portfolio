@@ -131,10 +131,18 @@ button { font: inherit; cursor: pointer; }
 }
 .hero__card-name { color: #fff; font-weight: 600; font-size: 1.15rem; }
 .hero__card-role { color: #9fb0c8; font-size: 0.9rem; margin-top: 4px; }
-.hero__pillars { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 24px; }
+.hero__value { margin-top: 26px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.1); text-align: left; }
+.hero__value-title {
+  margin: 0 0 14px; text-align: center; font-size: 0.72rem; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: #9fb0c8;
+}
+.hero__value-row { display: grid; grid-template-columns: 52px 1fr; gap: 10px; align-items: start; }
+.hero__value-row + .hero__value-row { margin-top: 12px; }
+.hero__value-role { padding-top: 5px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.06em; color: var(--gold); }
+.hero__pillars { display: flex; flex-wrap: wrap; gap: 6px; }
 .hero__pillars span {
-  font-size: 0.78rem; padding: 6px 12px; border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.16); color: #dfe6f0;
+  font-size: 0.76rem; padding: 5px 11px; border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16); background: rgba(255, 255, 255, 0.04); color: #dfe6f0;
 }
 
 .stats {
