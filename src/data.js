@@ -9,7 +9,7 @@ export const profile = {
   phone: '01911-612696',
   phoneHref: 'tel:+8801911612696',
   email: 'alam689@gmail.com',
-  seeking: 'CIO · CTO · CBPO',
+  seeking: 'CXO-level IT leadership',
   cvFile: 'Md_Khorshed_Alam_CV.docx', // served from public/; replace with a PDF if preferred
   photo: 'khorshed-alam.jpg', // served from public/
   linkedin: 'https://www.linkedin.com/in/md-khorshed-alam-90b74624/',
