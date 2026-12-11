@@ -161,9 +161,9 @@ export const education = [
 
 export const certifications = [
   { name: 'Project Management Certification', issuer: 'University of Dhaka', year: '2015' },
-  { name: 'Oracle Certified Associate (OCA) & Oracle Certified Professional (OCP), Oracle Database', issuer: 'Oracle Corporation', year: '2008–2009' },
   { name: 'Oracle Database Administrator Certified Professional', issuer: 'Oracle Corporation', year: '2015' },
   { name: 'Linux System Administration & Server Configuration', issuer: 'IAC, BUET, Dhaka', year: '2012' },
+  { name: 'Oracle Certified Associate (OCA) & Oracle Certified Professional (OCP), Oracle Database', issuer: 'Oracle Corporation', year: '2008–2009' },
 ];
 
 export const languages = [
