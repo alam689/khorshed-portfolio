@@ -13,6 +13,9 @@ export const profile = {
   cvFile: 'Khorshed_Alam_CV.docx', // served from public/; replace with a PDF if preferred
   photo: 'khorshed-alam.jpg', // served from public/
   linkedin: 'https://www.linkedin.com/in/md-khorshed-alam-90b74624/',
+  // Web3Forms access key (from web3forms.com). Contact form messages are emailed to you.
+  // Leave empty to fall back to opening the visitor's email app.
+  web3formsKey: '',
   tagline:
     'I redesign how businesses work, then build the technology that runs them, from IT strategy and governance to ERP, data and secure infrastructure.',
   summary: [
@@ -163,7 +166,7 @@ export const certifications = [
   { name: 'Oracle Database Administrator Certified Professional', issuer: 'Oracle Corporation', year: '2015' },
   { name: 'Project Management Certification', issuer: 'University of Dhaka', year: '2015' },
   { name: 'Linux System Administration & Server Configuration', issuer: 'IAC, BUET, Dhaka', year: '2012' },
-  { name: 'Oracle Certified Associate (OCA) & Oracle Certified Professional (OCP), Oracle Database', issuer: 'Oracle Corporation', year: '2008–2009' },
+  { name: 'Oracle Certified Associate (OCA) & Oracle Certified Professional (OCP) — Developer', issuer: 'Oracle Corporation', year: '2008–2009' },
 ];
 
 export const languages = [
