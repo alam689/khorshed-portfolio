@@ -8,6 +8,8 @@ import Skills from './components/Skills.jsx';
 import Education from './components/Education.jsx';
 import Contact from './components/Contact.jsx';
 import Footer from './components/Footer.jsx';
+import BackToTop from './components/BackToTop.jsx';
+import Assistant from './components/Assistant.jsx';
 import { useReveal } from './hooks.js';
 
 export default function App() {
@@ -26,6 +28,8 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <Assistant />
+      <BackToTop />
     </>
   );
 }
