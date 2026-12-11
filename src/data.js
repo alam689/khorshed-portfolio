@@ -228,17 +228,18 @@ export const provenSkills = [
   'Firewall', 'WAF (Web Application Firewall)',
 ];
 
+// `key` marks a headline credential (its text is the card label); `schoolLevel` items start collapsed.
 export const education = [
-  { degree: 'Master of Information Technology (MIT)', school: 'University of Dhaka', year: '2015' },
+  { degree: 'Master of Information Technology (MIT)', school: 'Institute of Information Technology, University of Dhaka', year: '2015', key: 'Postgraduate degree', icon: 'cap' },
   { degree: 'PG Diploma in IT: Database Design & Development', school: 'IDB Scholarship Project', year: '2008' },
   { degree: 'BSc in Mathematics', school: 'Shahjalal University of Science & Technology', year: '2006' },
-  { degree: 'Higher Secondary Certificate (Science)', school: 'Juranpur Adarsha College', year: '1999' },
-  { degree: 'Secondary School Certificate (Science)', school: 'Jamal Kandi Osmania High School', year: '1997' },
+  { degree: 'Higher Secondary Certificate (Science)', school: 'Juranpur Adarsha College', year: '1999', schoolLevel: true },
+  { degree: 'Secondary School Certificate (Science)', school: 'Jamal Kandi Osmania High School', year: '1997', schoolLevel: true },
 ];
 
 export const certifications = [
-  { name: 'Oracle Database Administrator Certified Professional', issuer: 'Oracle Corporation', year: '2015' },
-  { name: 'Project Management Certification', issuer: 'University of Dhaka', year: '2015' },
+  { name: 'Oracle Database Administrator Certified Professional', issuer: 'Oracle Corporation', year: '2015', key: 'Professional certification', icon: 'database' },
+  { name: 'Project Management Certification', issuer: 'University of Dhaka', year: '2015', key: 'Management certification', icon: 'briefcase' },
   { name: 'Linux System Administration & Server Configuration', issuer: 'IAC, BUET, Dhaka', year: '2012' },
   { name: 'Oracle Certified Associate (OCA) & Oracle Certified Professional (OCP) — Developer', issuer: 'Oracle Corporation', year: '2008–2009' },
 ];

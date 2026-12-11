@@ -406,9 +406,27 @@ button { font: inherit; cursor: pointer; }
 .edu__list li { display: grid; grid-template-columns: 64px 1fr; gap: 16px; align-items: start; padding: 18px 20px; background: #fff; border: 1px solid var(--line); border-radius: 14px; }
 .edu__year { font-family: var(--serif); font-weight: 700; color: var(--gold-600); font-size: 1.15rem; }
 .edu__title { font-weight: 600; color: var(--ink); }
-.certs { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
-.cert { padding: 20px 22px; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 14px; }
-.cert .muted { margin-top: 4px; font-size: 0.9rem; }
+
+/* Headline credentials */
+.creds { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 48px; }
+.cred {
+  position: relative; overflow: hidden; padding: 28px; border-radius: var(--radius);
+  background: var(--navy-900); color: #b8c4d6; transition: transform 0.25s, box-shadow 0.25s, opacity 0.7s;
+}
+.cred:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.cred::after {
+  content: ''; position: absolute; inset: auto -50px -70px auto; width: 170px; height: 170px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(227, 178, 91, 0.22), transparent 70%);
+}
+.cred__top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; }
+.cred__icon {
+  display: grid; place-items: center; width: 46px; height: 46px; border-radius: 12px;
+  background: rgba(227, 178, 91, 0.14); color: var(--gold);
+}
+.cred__year { font-family: var(--serif); font-size: 1.6rem; font-weight: 700; color: rgba(255, 255, 255, 0.85); }
+.cred__label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal); }
+.cred h3 { color: #fff; font-size: 1.15rem; line-height: 1.35; margin: 8px 0 10px; }
+.cred__org { position: relative; z-index: 1; font-size: 0.9rem; }
 
 /* Contact */
 .contact { display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px; align-items: start; }
@@ -461,7 +479,7 @@ a.contact__item:hover { border-color: var(--gold); box-shadow: var(--shadow); }
   .nav { background: rgba(7, 21, 38, 0.92); }
 
   .hero { padding-top: 120px; }
-  .hero__inner, .about, .edu, .contact { grid-template-columns: 1fr; }
+  .hero__inner, .about, .edu, .contact, .creds { grid-template-columns: 1fr; }
   .hero__card { max-width: none; }
   .stats { grid-template-columns: repeat(2, 1fr); margin-top: 56px; }
   .stat:nth-child(3) { border-left: 0; }
