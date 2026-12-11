@@ -54,28 +54,59 @@ export const competencies = [
   { icon: 'factory', title: 'Manufacturing & Supply Chain', text: 'Systems for production, supply chain, sales and distribution.' },
 ];
 
+// Career progression strip above the timeline; the last step is the role being sought.
+export const careerPath = [
+  { year: '2009', role: 'Software Engineer', org: 'AdvancedERP' },
+  { year: '2013', role: 'Senior Software Engineer', org: 'SM Group' },
+  { year: '2015', role: 'General Manager (IT)', org: 'Shakti Foundation' },
+  { year: '2017', role: 'Head of IT', org: 'Premier Cement Group' },
+  { year: 'Next', role: 'CIO · CTO · CBPO', org: 'Enterprise leadership', next: true },
+];
+
 export const experience = [
   {
     role: 'Head of IT',
     company: 'Premier Cement Mills Limited',
     period: 'Oct 2017 – Present',
     location: 'Dhaka, Bangladesh',
+    featured: true,
+    level: 'Executive IT leadership',
     summary:
-      'Lead the IT function for a cement manufacturer and its sister concerns, accountable for IT strategy, governance, business systems, infrastructure and information security.',
-    highlights: [
-      'Led preparation of the IT Policy & IT Governance Framework and Information Security Policy for Board approval, with an IT Steering Committee governing IT and information security.',
-      'Own the ERP platform end to end (development, implementation, customization and continuous improvement) across finance, procurement, inventory, production, sales and distribution.',
-      'Lead business process analysis and re-engineering, redesigning cross-functional workflows to remove manual handoffs, duplicate data entry and approval delays.',
-      'Delivered a mobile sales-force application on Python/Django REST APIs: dealer orders, challan allocation, retailer credit, collections, attendance and target-vs-achievement tracking.',
-      'Led modernization of the core ERP database platform, including migration from SQL Server 2016 to SQL Server 2025, performance tuning, recovery and audit controls.',
-      'Defined a phased security roadmap covering next-generation firewall, web application firewall and SIEM-based monitoring.',
-      'Oversee IT infrastructure, networks, end-user services and technology vendors.',
-      'Extend ERP, technology and web platform support to sister concerns Delta LPG, Delta Agro Food Industries and Rupsha Edible Oil.',
+      'Lead the IT function for a listed cement manufacturer and its sister concerns, accountable for IT strategy, governance, business systems, infrastructure and information security.',
+    scope: ['4 business units', 'Board-level IT governance', 'Group ERP owner', 'IT budget & vendors', 'Information security'],
+    groups: [
+      {
+        icon: 'compass',
+        title: 'Strategy & Governance',
+        items: [
+          { lead: 'IT strategy', text: 'Set the IT strategy and digital transformation agenda with senior management, prioritising technology investment against business value.' },
+          { lead: 'Board-level IT governance', text: 'Led the IT Policy, IT Governance Framework and Information Security Policy for Board approval, with an IT Steering Committee governing IT and information security.' },
+          { lead: 'Investment & vendors', text: 'Own the IT budget and technology investment priorities, and oversee infrastructure, networks, end-user services and technology vendors.' },
+        ],
+      },
+      {
+        icon: 'flow',
+        title: 'Business Transformation',
+        items: [
+          { lead: 'Process re-engineering', text: 'Redesigned order-to-cash and procure-to-pay before automating them, removing manual handoffs, duplicate data entry and approval delays.' },
+          { lead: 'Digital sales channel', text: 'Delivered a mobile sales-force platform on Python/Django REST APIs for dealer orders, challan allocation, retailer credit, collections, attendance and target-vs-achievement tracking.' },
+          { lead: 'Group-wide reach', text: 'Extended ERP, technology and web platforms to sister concerns Delta LPG, Delta Agro Food Industries and Rupsha Edible Oil.' },
+        ],
+      },
+      {
+        icon: 'shield',
+        title: 'Platforms & Security',
+        items: [
+          { lead: 'ERP ownership', text: 'Own the ERP end to end, from development and implementation to continuous improvement, across finance, procurement, inventory, production, sales and distribution.' },
+          { lead: 'Platform modernization', text: 'Led migration of the core ERP database from SQL Server 2016 to SQL Server 2025, with performance tuning, recovery and audit controls.' },
+          { lead: 'Cyber risk roadmap', text: 'Defined a phased plan for next-generation firewall, web application firewall and SIEM-based monitoring.' },
+        ],
+      },
     ],
-    tags: ['IT Strategy', 'Governance', 'ERP', 'BPR', 'Security', 'Django', 'SQL Server'],
   },
   {
     role: 'General Manager (IT)',
+    level: 'First IT leadership role',
     company: 'Shakti Foundation for Disadvantaged Women',
     period: 'Dec 2015 – Sep 2017',
     location: 'Banani, Dhaka',
@@ -90,6 +121,7 @@ export const experience = [
   },
   {
     role: 'Senior Software Engineer',
+    level: 'Engineering foundation',
     company: 'SM Group of Companies Limited',
     period: 'Jul 2013 – Dec 2015',
     location: 'Gulshan, Dhaka',
@@ -103,15 +135,16 @@ export const experience = [
   },
   {
     role: 'Software Engineer',
+    level: 'Engineering foundation',
     company: 'AdvancedERP (BD) Limited',
     period: 'Dec 2009 – Jun 2013',
     location: 'DOHS, Baridhara, Dhaka',
     summary: 'Worked on ERP product development, web-based ERP solutions and client implementation projects.',
     highlights: [
+      'Delivered for Ibn Sina Pharmaceuticals, Meghna Group, Bestway Group, Narayanganj Club, Destiny Group, Concord Group and RAK Ceramics.',
       'Developed ERP modules for Accounts, Procurement, Inventory, Order Processing, Production, HR, Payroll, Fleet, Merchandising, Commercial and Loan Management.',
       'Participated in ERP implementation, customization and client-specific requirement analysis.',
       'Developed operational and management reports using Crystal Reports and Jasper Reports.',
-      'Delivered for Ibn Sina Pharmaceuticals, Meghna Group, Bestway Group, Narayanganj Club, Destiny Group, Concord Group and RAK Ceramics.',
     ],
     tags: ['ERP Product', 'Oracle', 'Implementation'],
   },
