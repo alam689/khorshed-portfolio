@@ -92,7 +92,7 @@ button { font: inherit; cursor: pointer; }
 .nav__toggle { display: none; background: none; border: 0; color: #fff; padding: 6px; }
 
 /* ---------- Hero ---------- */
-.hero { position: relative; background: var(--navy-950); color: #cfd8e6; padding: 150px 0 0; overflow: hidden; }
+.hero { position: relative; background: var(--navy-950); color: #cfd8e6; padding: 104px 0 0; overflow: hidden; }
 .hero__bg {
   position: absolute; inset: 0; pointer-events: none;
   background:
@@ -549,7 +549,7 @@ button { font: inherit; cursor: pointer; }
   .nav__links a { padding: 12px 14px; }
   .nav { background: rgba(7, 21, 38, 0.92); }
 
-  .hero { padding-top: 120px; }
+  .hero { padding-top: 96px; }
   .hero__inner, .about, .edu, .contact, .creds { grid-template-columns: 1fr; }
   .engage { grid-template-columns: 1fr; }
   .about__side { position: static; }
