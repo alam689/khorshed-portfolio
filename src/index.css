@@ -354,14 +354,58 @@ button { font: inherit; cursor: pointer; }
 .tag { font-size: 0.78rem; padding: 4px 12px; border-radius: 999px; background: var(--bg-alt); color: var(--text); border: 1px solid var(--line); }
 
 /* Initiatives */
+.outcomes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.outcome {
+  display: flex; align-items: flex-start; gap: 12px; padding: 16px; text-align: left; cursor: pointer;
+  border-radius: 16px; background: #fff; border: 1px solid var(--line); color: var(--text); font: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s, background 0.2s;
+}
+.outcome:hover { border-color: var(--gold); transform: translateY(-2px); box-shadow: var(--shadow); }
+.outcome:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.outcome__icon {
+  flex: none; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 11px;
+  background: var(--navy-900); color: var(--gold);
+}
+.outcome__body { flex: 1; min-width: 0; }
+.outcome__label { display: block; font-weight: 700; font-size: 0.92rem; color: var(--navy-900); }
+.outcome__text { display: block; margin-top: 3px; font-size: 0.8rem; line-height: 1.4; color: var(--muted); }
+.outcome__count {
+  flex: none; min-width: 26px; height: 26px; padding: 0 8px; border-radius: 999px; display: grid; place-items: center;
+  font-size: 0.78rem; font-weight: 700; background: var(--bg-alt); color: var(--navy-900);
+}
+.outcome--on { background: var(--navy-900); border-color: var(--navy-900); box-shadow: var(--shadow-lg); }
+.outcome--on .outcome__icon { background: var(--gold); color: var(--navy-950); }
+.outcome--on .outcome__label { color: #fff; }
+.outcome--on .outcome__text { color: #b8c4d6; }
+.outcome--on .outcome__count { background: var(--gold); color: var(--navy-950); }
+.outcomes__hint { margin: 16px 0 26px; font-size: 0.86rem; color: var(--muted); min-height: 1.5em; }
+.outcomes__hint strong { color: var(--navy-900); }
+.outcomes__reset {
+  border: 0; background: none; padding: 0; font: inherit; font-weight: 600; color: var(--gold-600); cursor: pointer;
+  text-decoration: underline; text-underline-offset: 3px;
+}
 .initiatives { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .initiative {
   position: relative; overflow: hidden; padding: 28px 28px 26px; border-radius: var(--radius);
   background: var(--navy-900); color: #b8c4d6;
   display: flex; flex-direction: column;
-  transition: transform 0.25s, box-shadow 0.25s, opacity 0.7s;
+  transition: transform 0.25s, box-shadow 0.25s, opacity 0.4s, filter 0.4s;
 }
-.initiative__top { position: relative; z-index: 1; display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.initiative__top { position: relative; z-index: 1; display: flex; align-items: center; gap: 12px; margin-bottom: 18px; padding-right: 56px; }
+.initiative__outcome {
+  font-size: 0.72rem; font-weight: 600; padding: 4px 10px; border-radius: 999px;
+  color: var(--gold); border: 1px solid rgba(227, 178, 91, 0.4); background: rgba(227, 178, 91, 0.08);
+}
+.initiative__serves {
+  position: relative; z-index: 1; display: flex; align-items: center; gap: 8px; margin-top: 14px;
+  color: #9fb0c8;
+}
+.initiative p.initiative__serves { font-size: 0.8rem; }
+.initiative__serves svg { flex: none; color: var(--teal); }
+.initiative-wrap { display: flex; }
+.initiative-wrap > .initiative { flex: 1; }
+.initiative.initiative--dim { opacity: 0.3; filter: grayscale(0.7); transform: scale(0.98); }
+.initiative--match { box-shadow: 0 0 0 2px var(--gold), var(--shadow-lg); }
 .initiative__icon {
   display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 11px;
   background: rgba(227, 178, 91, 0.14); color: var(--gold);
@@ -576,7 +620,7 @@ button { font: inherit; cursor: pointer; }
 /* ---------- Responsive ---------- */
 @media (max-width: 1024px) {
   .tier { grid-template-columns: 1fr; }
-  .initiatives { grid-template-columns: repeat(2, 1fr); }
+  .initiatives, .outcomes { grid-template-columns: repeat(2, 1fr); }
   .job__groups { grid-template-columns: 1fr; }
   .pillars { grid-template-columns: 1fr; }
 }
@@ -607,7 +651,8 @@ button { font: inherit; cursor: pointer; }
 
 @media (max-width: 600px) {
   .container { width: calc(100% - 32px); }
-  .initiatives, .field-row, .principles { grid-template-columns: 1fr; }
+  .initiatives, .field-row, .principles, .outcomes { grid-template-columns: 1fr; }
+  .outcome { padding: 12px 14px; align-items: center; }
   .tier { padding: 16px; }
   .tier__cards { grid-template-columns: 1fr; }
   .about__lead { font-size: 1.2rem !important; }

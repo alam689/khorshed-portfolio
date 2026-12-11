@@ -187,10 +187,20 @@ export const experience = [
 
 // Ordered by what an executive panel weighs first: governance, risk, group scope, then delivery.
 // `why` explains what the work enables for the business.
+// Initiatives section: the business outcome each initiative serves. Used as filters.
+export const initiativeOutcomes = [
+  { key: 'risk', icon: 'shield', label: 'Risk & control', text: 'Board oversight of technology and cyber risk' },
+  { key: 'scale', icon: 'layers', label: 'Efficiency & scale', text: 'Better processes on shared platforms' },
+  { key: 'growth', icon: 'chart', label: 'Commercial visibility', text: 'Field sales data in management’s hands' },
+  { key: 'resilience', icon: 'database', label: 'Resilience', text: 'Core systems current and recoverable' },
+];
+
 export const initiatives = [
   {
     icon: 'compass',
     title: 'IT Governance Framework',
+    outcome: 'risk',
+    serves: 'Board of Directors',
     kicker: 'Governance',
     text: 'IT Policy, IT Governance Framework and Information Security Policy prepared for Board approval, overseen by an IT Steering Committee.',
     why: 'Gives the Board clear oversight of technology risk, investment and accountability.',
@@ -198,6 +208,8 @@ export const initiatives = [
   {
     icon: 'shield',
     title: 'Phased Security Roadmap',
+    outcome: 'risk',
+    serves: 'Board & senior management',
     kicker: 'Cyber risk',
     text: 'Staged plan for next-generation firewall, web application firewall and SIEM-based monitoring.',
     why: 'Turns cyber risk into a staged plan the business can approve, fund and track.',
@@ -205,6 +217,8 @@ export const initiatives = [
   {
     icon: 'layers',
     title: 'Group-wide ERP & Platforms',
+    outcome: 'scale',
+    serves: 'Four business units',
     kicker: 'Multi-business',
     text: 'ERP, technology and web platform support extended from Premier Cement to Delta LPG, Delta Agro Food Industries and Rupsha Edible Oil.',
     why: 'Extends one IT function’s platforms and expertise across four businesses.',
@@ -212,6 +226,8 @@ export const initiatives = [
   {
     icon: 'flow',
     title: 'Process Re-engineering',
+    outcome: 'scale',
+    serves: 'Sales, finance & procurement',
     kicker: 'Business process',
     text: 'Order-to-cash and procure-to-pay redesigned before automation, removing manual handoffs, duplicate data entry and approval delays.',
     why: 'Fixes the process first, so automation speeds up the right work.',
@@ -219,6 +235,8 @@ export const initiatives = [
   {
     icon: 'spark',
     title: 'Mobile Sales-Force Platform',
+    outcome: 'growth',
+    serves: 'Sales management',
     kicker: 'Digital sales',
     text: 'Field app on Django REST APIs covering dealer orders, challan allocation, retailer credit, collections, attendance and targets across the sales hierarchy.',
     why: 'Gives sales management direct visibility of orders, credit, collections and targets from the field.',
@@ -226,6 +244,8 @@ export const initiatives = [
   {
     icon: 'database',
     title: 'ERP Database Modernization',
+    outcome: 'resilience',
+    serves: 'Operations & audit',
     kicker: 'Platform',
     text: 'Core ERP database migrated from SQL Server 2016 to SQL Server 2025, with performance tuning, recovery and audit controls.',
     why: 'Keeps the system the business runs on current, supported, recoverable and auditable.',
