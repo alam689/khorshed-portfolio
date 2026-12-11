@@ -1,4 +1,4 @@
-import { profile, leadershipValue, stats } from '../data.js';
+import { profile, heroMandate, leadershipGroups, sectorsLed, stats } from '../data.js';
 import { useCountUp } from '../hooks.js';
 import Icon from './Icon.jsx';
 
@@ -21,14 +21,26 @@ export default function Hero() {
       <div className="hero__bg" aria-hidden="true" />
       <div className="container hero__inner">
         <div className="hero__text">
-          <p className="eyebrow">
-            <span className="dot" /> {profile.currentRole}
+          <p className="hero__status">
+            <span className="hero__pulse" aria-hidden="true" /> Open to {profile.seeking} roles
           </p>
+          <p className="eyebrow">{profile.currentRole}</p>
           <h1>
             {profile.name}
             <span className="hero__title">{profile.title}</span>
           </h1>
           <p className="hero__tagline">{profile.tagline}</p>
+          <ul className="mandate">
+            {heroMandate.map((m) => (
+              <li key={m.title}>
+                <span className="mandate__icon"><Icon name={m.icon} size={18} /></span>
+                <span>
+                  <strong>{m.title}</strong>
+                  <small>{m.text}</small>
+                </span>
+              </li>
+            ))}
+          </ul>
           <div className="hero__cta">
             <a href="#contact" className="btn btn--primary">
               Get in touch <Icon name="arrow" size={18} />
@@ -42,7 +54,6 @@ export default function Hero() {
           </div>
           <ul className="hero__meta">
             <li><Icon name="pin" size={16} /> {profile.location}</li>
-            <li><Icon name="briefcase" size={16} /> Open to {profile.seeking} roles</li>
             {profile.linkedin && (
               <li>
                 <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="hero__link">
@@ -59,13 +70,21 @@ export default function Hero() {
           </div>
           <div className="hero__card-name">{profile.name}</div>
           <div className="hero__card-role">{profile.currentRole}</div>
+          <div className="hero__sectors" aria-label="Businesses led">
+            {sectorsLed.map((s) => <span key={s}>{s}</span>)}
+          </div>
           <div className="hero__value">
             <p className="hero__value-title">CXO-level IT leadership</p>
-            <div className="hero__pillars">
-              {leadershipValue.map((p) => (
-                <span key={p}>{p}</span>
+            <dl className="hero__groups">
+              {leadershipGroups.map((g) => (
+                <div key={g.tier} className="hero__group">
+                  <dt>{g.tier}</dt>
+                  <dd className="hero__pillars">
+                    {g.items.map((p) => <span key={p}>{p}</span>)}
+                  </dd>
+                </div>
               ))}
-            </div>
+            </dl>
           </div>
         </aside>
       </div>

@@ -42,17 +42,23 @@ export const atAGlance = [
   { label: 'Based in', value: 'Dhaka, Bangladesh' },
 ];
 
-// Hero card: CXO-level IT leadership value, backed by work described elsewhere on the site.
-export const leadershipValue = [
-  'Board-approved IT governance',
-  'Group-wide ERP',
-  'End-to-end process re-engineering',
-  'Cyber risk roadmap',
-  'Platform modernization',
-  'Mobile & API delivery',
-  'Data & BI',
-  'Change leadership',
+// Hero: the leadership mandate, three areas backed by work described elsewhere on the site.
+export const heroMandate = [
+  { icon: 'compass', title: 'Strategy & governance', text: 'IT policy and security frameworks taken to the Board' },
+  { icon: 'flow', title: 'Transformation & ERP', text: 'Group-wide ERP and end-to-end process redesign' },
+  { icon: 'shield', title: 'Secure, modern platforms', text: 'Cyber risk roadmap, infrastructure, data and BI' },
 ];
+
+// Hero card: CXO-level IT leadership value, grouped from boardroom to engine room.
+export const leadershipGroups = [
+  { tier: 'Boardroom', items: ['Board-approved IT governance', 'Cyber risk roadmap', 'Change leadership'] },
+  { tier: 'Business', items: ['Group-wide ERP', 'End-to-end process re-engineering', 'Data & BI'] },
+  { tier: 'Engine room', items: ['Platform modernization', 'Mobile & API delivery'] },
+];
+export const leadershipValue = leadershipGroups.flatMap((g) => g.items);
+
+// Hero card: businesses currently led.
+export const sectorsLed = ['Cement', 'LPG', 'Agro-food', 'Edible oil'];
 
 export const stats = [
   { value: 17, suffix: '+', label: 'Years in enterprise technology' },
