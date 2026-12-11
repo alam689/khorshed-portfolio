@@ -38,7 +38,7 @@ export const atAGlance = [
   { label: 'Current role', value: 'Head of IT, Premier Cement Mills Limited' },
   { label: 'Sectors led', value: 'Cement · LPG · Agro-food · Edible oil' },
   { label: 'Earlier sectors', value: 'Garments & textile · Pharmaceuticals · Logistics · Ceramics · Microfinance · Diversified group · ERP software' },
-  { label: 'Qualification', value: 'Master of IT, University of Dhaka' },
+  { label: 'Qualification', value: 'Master in Information Technology (MIT)' },
   { label: 'Based in', value: 'Dhaka, Bangladesh' },
 ];
 
@@ -247,7 +247,7 @@ export const skillPillars = [
 
 // `key` marks a headline credential (its text is the card label); `schoolLevel` items start collapsed.
 export const education = [
-  { degree: 'Master of Information Technology (MIT)', school: 'Institute of Information Technology, University of Dhaka', year: '2015', key: 'Postgraduate degree', icon: 'cap' },
+  { degree: 'Master in Information Technology (MIT)', school: 'Institute of Information Technology, University of Dhaka', year: '2015', key: 'Postgraduate degree', icon: 'cap' },
   { degree: 'PG Diploma in IT: Database Design & Development', school: 'IDB Scholarship Project', year: '2008' },
   { degree: 'BSc in Mathematics', school: 'Shahjalal University of Science & Technology', year: '2006' },
   { degree: 'Higher Secondary Certificate (Science)', school: 'Juranpur Adarsha College', year: '1999', schoolLevel: true },
