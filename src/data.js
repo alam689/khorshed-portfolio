@@ -38,7 +38,7 @@ export const atAGlance = [
   { label: 'Current role', value: 'Head of IT, Premier Cement Mills Limited' },
   { label: 'Sectors led', value: 'Cement · LPG · Agro-food · Edible oil' },
   { label: 'Earlier sectors', value: 'Garments & textile · Pharmaceuticals · Logistics · Ceramics · Microfinance · Diversified group · ERP software' },
-  { label: 'Qualification', value: 'Master in Information Technology (MIT)' },
+  { label: 'Qualification', value: 'Master in Information Technology (MIT), University of Dhaka' },
   { label: 'Based in', value: 'Dhaka, Bangladesh' },
 ];
 
