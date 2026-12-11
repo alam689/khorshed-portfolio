@@ -48,6 +48,7 @@ export function runContentTests(check) {
     ['Where is he based?', /Dhaka/],
     ['Can I download the CV?', /CV/],
     ['oracle certified?', /Oracle/],
+    ['Do you have AI experience?', /AI/],
     ['How can I contact you?', new RegExp(profile.email.replace(/[.]/g, '\\.'))],
   ];
   for (const [q, re] of expected) {

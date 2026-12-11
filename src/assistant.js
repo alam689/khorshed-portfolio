@@ -48,6 +48,14 @@ const topics = [
     },
   },
   {
+    keywords: ['ai', 'artificial', 'intelligence', 'analytics', 'predictive', 'forecast', 'forecasting', 'anomaly', 'insights', 'bi'],
+    answer: () => {
+      const a = initiatives.find((i) => i.kicker === 'AI & analytics');
+      return `${a.text} ${a.why}`;
+    },
+    action: { label: 'Open Initiatives', href: '#initiatives' },
+  },
+  {
     keywords: ['erp', 'sap', 'finance', 'procurement', 'inventory', 'production', 'modules', 'system'],
     answer: () =>
       `${profile.shortName} owns the ERP end to end across finance, procurement, inventory, production, sales and distribution, for Premier Cement and sister concerns Delta LPG, Delta Agro Food Industries and Rupsha Edible Oil. Earlier, ${profile.shortName} built ERP products and implemented them for clients including Meghna Group, Concord Group, RAK Ceramics and Ibn Sina Pharmaceuticals.`,

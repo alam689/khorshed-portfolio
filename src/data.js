@@ -52,7 +52,7 @@ export const heroMandate = [
 // Hero card: CXO-level IT leadership value, grouped from boardroom to engine room.
 export const leadershipGroups = [
   { tier: 'Boardroom', items: ['Board-approved IT governance', 'Cyber risk roadmap', 'Change leadership'] },
-  { tier: 'Business', items: ['Group-wide ERP', 'End-to-end process re-engineering', 'Data & BI'] },
+  { tier: 'Business', items: ['Group-wide ERP', 'End-to-end process re-engineering', 'Data, BI & AI'] },
   { tier: 'Engine room', items: ['Platform modernization', 'Mobile & API delivery'] },
 ];
 export const leadershipValue = leadershipGroups.flatMap((g) => g.items);
@@ -81,7 +81,7 @@ export const competencies = [
   { icon: 'flow', tier: 'business', title: 'Business Process Re-engineering', text: 'Redesigning order-to-cash and procure-to-pay before automating them.' },
   { icon: 'spark', tier: 'business', title: 'Digital Transformation', text: 'Change leadership that moves people and processes, not only systems.' },
   { icon: 'shield', tier: 'board', title: 'Information Security & Risk', text: 'Security policy, NGFW, WAF and SIEM roadmaps, plus business continuity.' },
-  { icon: 'chart', tier: 'engine', title: 'Data & Business Intelligence', text: 'Reporting and decision support that leadership can act on.' },
+  { icon: 'chart', tier: 'engine', title: 'Data, Analytics & AI', text: 'AI-assisted reporting, predictive analytics and decision support leadership can act on.' },
   { icon: 'code', tier: 'engine', title: 'Full-Stack Delivery', text: 'Hands-on with Python, Node.js and React, from API design to UI.' },
   { icon: 'wallet', tier: 'board', title: 'IT Budgeting & Vendors', text: 'Budget ownership, vendor selection and contract management.' },
   { icon: 'users', tier: 'board', title: 'Team Leadership', text: 'Mentoring teams and aligning stakeholders across business units.' },
@@ -126,6 +126,7 @@ export const experience = [
           { lead: 'Process re-engineering', text: 'Redesigned order-to-cash and procure-to-pay before automating them, removing manual handoffs, duplicate data entry and approval delays.' },
           { lead: 'Digital sales channel', text: 'Delivered a mobile sales-force platform on Python/Django REST APIs for dealer orders, challan allocation, retailer credit, collections, attendance and target-vs-achievement tracking.' },
           { lead: 'Group-wide reach', text: 'Extended ERP, technology and web platforms to sister concerns Delta LPG, Delta Agro Food Industries and Rupsha Edible Oil.' },
+          { lead: 'ERP intelligence & AI', text: 'Led AI-powered enhancements to the ERP: AI-assisted reporting, natural-language querying of ERP data, automated management summaries, anomaly detection, predictive sales and demand analysis, inventory optimization and intelligent financial and operational performance monitoring.' },
         ],
       },
       {
@@ -192,7 +193,7 @@ export const initiativeOutcomes = [
   { key: 'risk', icon: 'shield', label: 'Risk & control', text: 'Board oversight of technology and cyber risk' },
   { key: 'scale', icon: 'layers', label: 'Efficiency & scale', text: 'Better processes on shared platforms' },
   { key: 'growth', icon: 'chart', label: 'Commercial visibility', text: 'Field sales data in management’s hands' },
-  { key: 'resilience', icon: 'database', label: 'Resilience', text: 'Core systems current and recoverable' },
+  { key: 'insight', icon: 'spark', label: 'Decision intelligence', text: 'AI and analytics behind faster decisions' },
 ];
 
 export const initiatives = [
@@ -233,7 +234,7 @@ export const initiatives = [
     why: 'Fixes the process first, so automation speeds up the right work.',
   },
   {
-    icon: 'spark',
+    icon: 'chart',
     title: 'Mobile Sales-Force Platform',
     outcome: 'growth',
     serves: 'Sales management',
@@ -242,13 +243,13 @@ export const initiatives = [
     why: 'Gives sales management direct visibility of orders, credit, collections and targets from the field.',
   },
   {
-    icon: 'database',
-    title: 'ERP Database Modernization',
-    outcome: 'resilience',
-    serves: 'Operations & audit',
-    kicker: 'Platform',
-    text: 'Core ERP database migrated from SQL Server 2016 to SQL Server 2025, with performance tuning, recovery and audit controls.',
-    why: 'Keeps the system the business runs on current, supported, recoverable and auditable.',
+    icon: 'spark',
+    title: 'ERP Intelligence, AI & Business Analytics',
+    outcome: 'insight',
+    serves: 'Management & decision-makers',
+    kicker: 'AI & analytics',
+    text: 'AI-powered capabilities added to the ERP: AI-assisted reporting, natural-language querying of ERP data, automated management summaries, anomaly detection, predictive sales and demand analysis, inventory optimization and intelligent performance monitoring.',
+    why: 'Gives management faster insight and data-driven decisions across finance, sales, inventory and operations.',
   },
 ];
 
@@ -260,7 +261,7 @@ export const skills = [
   { group: 'Frontend', items: ['JavaScript', 'TypeScript', 'React'] },
   { group: 'Platforms & Infrastructure', items: ['Linux', 'Windows Server', 'IIS', 'Oracle APEX', 'Oracle Application Server'] },
   { group: 'Security & Governance', items: ['IT Governance Frameworks', 'Information Security Policy', 'Firewall', 'WAF (Web Application Firewall)'] },
-  { group: 'Reporting & BI', items: ['Crystal Reports', 'Jasper Reports', 'Decision Support'] },
+  { group: 'Reporting & BI', items: ['Crystal Reports', 'Jasper Reports', 'Decision Support', 'AI-assisted Analytics', 'Predictive Analytics'] },
 ];
 
 // Skills section: skill groups gathered into executive capability areas.
