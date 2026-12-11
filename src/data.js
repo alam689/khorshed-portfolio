@@ -238,13 +238,6 @@ export const skillPillars = [
   { icon: 'shield', title: 'Infrastructure, Security & Governance', value: 'Platforms and controls that keep the business running safely.', groups: ['Platforms & Infrastructure', 'Security & Governance'] },
 ];
 
-// Skills used in the key initiatives at Premier Cement (see `initiatives`); marked in the Skills section.
-export const provenSkills = [
-  'ERP', 'Business Analysis', 'Process Automation', 'Sales & Distribution', 'Microsoft SQL Server', 'Performance Tuning',
-  'Backup & Recovery', 'Python', 'Django / DRF', 'REST API Design', 'IT Governance Frameworks', 'Information Security Policy',
-  'Firewall', 'WAF (Web Application Firewall)',
-];
-
 // `key` marks a headline credential (its text is the card label); `schoolLevel` items start collapsed.
 export const education = [
   { degree: 'Master of Information Technology (MIT)', school: 'Institute of Information Technology, University of Dhaka', year: '2015', key: 'Postgraduate degree', icon: 'cap' },

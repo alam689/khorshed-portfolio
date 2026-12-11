@@ -1,8 +1,6 @@
-import { skills, skillPillars, provenSkills } from '../data.js';
+import { skills, skillPillars } from '../data.js';
 import Section from './Section.jsx';
 import Icon from './Icon.jsx';
-
-const proven = new Set(provenSkills);
 
 export default function Skills() {
   return (
@@ -12,9 +10,6 @@ export default function Skills() {
       title="Technical depth behind the strategy"
       intro="Architecture-level depth that keeps executive decisions grounded in what technology can actually deliver."
     >
-      <p className="skills__legend reveal">
-        <span className="chip chip--proven">Highlighted</span> skills were used in the key initiatives at Premier Cement.
-      </p>
       <div className="pillars">
         {skillPillars.map((p, i) => (
           <article key={p.title} className="pillar reveal" style={{ transitionDelay: `${(i % 2) * 80}ms` }}>
@@ -32,7 +27,7 @@ export default function Skills() {
                   <p className="pillar__label">{name}</p>
                   <div className="chips">
                     {group.items.map((it) => (
-                      <span key={it} className={`chip ${proven.has(it) ? 'chip--proven' : ''}`}>{it}</span>
+                      <span key={it} className="chip">{it}</span>
                     ))}
                   </div>
                 </div>
