@@ -347,17 +347,18 @@ button { font: inherit; cursor: pointer; }
 /* Profile assistant (floating chat) */
 .assist-fab {
   position: fixed; right: 24px; bottom: 24px; z-index: 70;
-  display: inline-flex; align-items: center; gap: 8px; height: 54px; min-width: 54px; padding: 0 20px 0 16px;
+  display: inline-flex; align-items: center; gap: 6px; height: 42px; min-width: 42px; padding: 0 16px 0 12px;
   border: 0; border-radius: 999px; background: var(--gold); color: var(--navy-950);
-  font-weight: 700; font-size: 0.92rem; cursor: pointer;
-  box-shadow: 0 14px 34px -10px rgba(201, 150, 61, 0.7);
+  font-weight: 700; font-size: 0.84rem; cursor: pointer;
+  box-shadow: 0 10px 26px -10px rgba(201, 150, 61, 0.7);
   transition: transform 0.2s, box-shadow 0.2s;
 }
 .assist-fab:hover { transform: translateY(-2px); }
 .assist-fab:focus-visible { outline: 3px solid var(--navy-700); outline-offset: 3px; }
-.assist-fab--open { padding: 0; justify-content: center; width: 54px; }
+.assist-fab--open { padding: 0; justify-content: center; width: 42px; }
+.assist-fab svg { width: 18px; height: 18px; }
 .assist {
-  position: fixed; right: 24px; bottom: 92px; z-index: 70;
+  position: fixed; right: 24px; bottom: 78px; z-index: 70;
   display: flex; flex-direction: column; width: 370px; max-height: min(600px, calc(100vh - 120px));
   background: #fff; border-radius: 20px; border: 1px solid var(--line); overflow: hidden;
   box-shadow: 0 30px 70px -20px rgba(11, 29, 51, 0.45);
@@ -399,8 +400,8 @@ button { font: inherit; cursor: pointer; }
 
 /* Back-to-top button */
 .to-top {
-  position: fixed; right: 24px; bottom: 90px; z-index: 60;
-  display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%;
+  position: fixed; right: 24px; bottom: 78px; z-index: 60;
+  display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%;
   border: 1px solid rgba(227, 178, 91, 0.6); background: var(--navy-900); color: var(--gold);
   box-shadow: var(--shadow-lg); cursor: pointer;
   opacity: 0; transform: translateY(12px); pointer-events: none;
@@ -578,10 +579,10 @@ button { font: inherit; cursor: pointer; }
   .path__step:last-child::before { display: none; }
   .path__step--next::before { background: var(--gold); }
   .contact__form { padding: 22px; }
-  .assist-fab { right: 16px; bottom: 16px; width: 54px; padding: 0; justify-content: center; }
+  .assist-fab { right: 16px; bottom: 16px; width: 42px; padding: 0; justify-content: center; }
   .assist-fab__label { display: none; }
   .footer { padding-bottom: 92px; }
   .footer__inner { padding-right: 0; }
-  .assist { right: 12px; left: 12px; bottom: 82px; width: auto; max-height: calc(100vh - 160px); }
-  .to-top { right: 19px; bottom: 80px; }
+  .assist { right: 12px; left: 12px; bottom: 68px; width: auto; max-height: calc(100vh - 160px); }
+  .to-top { right: 16px; bottom: 68px; }
 }
