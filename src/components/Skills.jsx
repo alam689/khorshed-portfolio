@@ -1,42 +1,44 @@
-import { useState } from 'react';
-import { skills } from '../data.js';
+import { skills, skillPillars, provenSkills } from '../data.js';
 import Section from './Section.jsx';
+import Icon from './Icon.jsx';
+
+const proven = new Set(provenSkills);
 
 export default function Skills() {
-  const [filter, setFilter] = useState('All');
-  const groups = ['All', ...skills.map((s) => s.group)];
-  const visible = filter === 'All' ? skills : skills.filter((s) => s.group === filter);
-
   return (
     <Section
       id="skills"
       eyebrow="Technology & Technical Skills"
-      title="A hands-on technical foundation"
-      intro="Architecture-level depth that keeps strategy grounded in what technology can actually deliver."
+      title="Technical depth behind the strategy"
+      intro="Architecture-level depth that keeps executive decisions grounded in what technology can actually deliver."
     >
-      <div className="filters reveal" role="tablist" aria-label="Filter skills">
-        {groups.map((g) => (
-          <button
-            key={g}
-            role="tab"
-            aria-selected={filter === g}
-            className={`filter ${filter === g ? 'filter--active' : ''}`}
-            onClick={() => setFilter(g)}
-          >
-            {g}
-          </button>
-        ))}
-      </div>
-      <div className="skills">
-        {visible.map((s) => (
-          <div key={s.group} className="skill-group">
-            <h3>{s.group}</h3>
-            <div className="chips">
-              {s.items.map((it) => (
-                <span key={it} className="chip">{it}</span>
-              ))}
-            </div>
-          </div>
+      <p className="skills__legend reveal">
+        <span className="chip chip--proven">Highlighted</span> skills were used in the key initiatives at Premier Cement.
+      </p>
+      <div className="pillars">
+        {skillPillars.map((p, i) => (
+          <article key={p.title} className="pillar reveal" style={{ transitionDelay: `${(i % 2) * 80}ms` }}>
+            <header className="pillar__head">
+              <span className="pillar__icon"><Icon name={p.icon} size={22} /></span>
+              <div>
+                <h3>{p.title}</h3>
+                <p className="pillar__value">{p.value}</p>
+              </div>
+            </header>
+            {p.groups.map((name) => {
+              const group = skills.find((s) => s.group === name);
+              return (
+                <div key={name} className="pillar__group">
+                  <p className="pillar__label">{name}</p>
+                  <div className="chips">
+                    {group.items.map((it) => (
+                      <span key={it} className={`chip ${proven.has(it) ? 'chip--proven' : ''}`}>{it}</span>
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
+          </article>
         ))}
       </div>
     </Section>

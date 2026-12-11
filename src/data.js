@@ -213,6 +213,21 @@ export const skills = [
   { group: 'Reporting & BI', items: ['Crystal Reports', 'Jasper Reports', 'Decision Support'] },
 ];
 
+// Skills section: skill groups gathered into executive capability areas.
+export const skillPillars = [
+  { icon: 'grid', title: 'Enterprise Applications', value: 'Runs the systems the whole business depends on.', groups: ['Enterprise Systems', 'ERP Modules'] },
+  { icon: 'database', title: 'Data & Platforms', value: 'Reliable, recoverable data behind every management decision.', groups: ['Databases', 'Reporting & BI'] },
+  { icon: 'code', title: 'Engineering & Integration', value: 'Can judge, and build, what delivery teams produce.', groups: ['Backend & APIs', 'Frontend'] },
+  { icon: 'shield', title: 'Infrastructure, Security & Governance', value: 'Platforms and controls that keep the business running safely.', groups: ['Platforms & Infrastructure', 'Security & Governance'] },
+];
+
+// Skills used in the key initiatives at Premier Cement (see `initiatives`); marked in the Skills section.
+export const provenSkills = [
+  'ERP', 'Business Analysis', 'Process Automation', 'Sales & Distribution', 'Microsoft SQL Server', 'Performance Tuning',
+  'Backup & Recovery', 'Python', 'Django / DRF', 'REST API Design', 'IT Governance Frameworks', 'Information Security Policy',
+  'Firewall', 'WAF (Web Application Firewall)',
+];
+
 export const education = [
   { degree: 'Master of Information Technology (MIT)', school: 'University of Dhaka', year: '2015' },
   { degree: 'PG Diploma in IT: Database Design & Development', school: 'IDB Scholarship Project', year: '2008' },
